@@ -1,0 +1,87 @@
+.logo {
+    font-family: 'Montserrat', sans-serif;
+    font-size: 60px;
+    color: red;
+    text-align: center;
+    font-weight: bold;
+    letter-spacing: 3px;
+}
+
+.container1 {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+    gap: 12px;
+    padding: 20px;
+}
+
+body {
+    background-color: #141414;
+    color: white;
+    font-family: Arial, sans-serif;
+    margin: 0px
+}
+
+div {
+    margin-bottom: 20px;
+}
+
+h2 {
+    margin-bottom: 15px;
+    padding-left: 20px;
+}
+
+
+
+
+
+.filmes img {
+    width: 100%;
+    border-radius: 6px;
+    display: block;
+}
+
+.container2 {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+    gap: 12px;
+    padding: 20px;
+}
+
+.container3 {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+    gap: 12px;
+    padding: 20px;
+}
+
+.filmes {
+    position: relative;
+    overflow: hidden;
+    text-decoration: none;
+    display: block;
+}
+
+
+.capa {
+    width: 100%;
+    display: block;
+}
+
+
+.preview {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    opacity: 0;
+    transition: 0.3s;
+}
+
+
+.filmes:hover .preview {
+    opacity: 1;
+}
+
+.filmes:hover .capa {
+    opacity: 0;
+}
